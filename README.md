@@ -74,6 +74,11 @@ No Gradle needed — the project builds with a plain shell script using the Andr
 
 The script downloads the Xposed API jar (compile-only) if missing, compiles resources with `aapt2`, compiles and dexes the Java sources, then zipaligns and signs the APK with a locally generated keystore (`tools/release.keystore`, created on first run — keep it private, it is git-ignored).
 
+## Changelog
+
+- **1.0.1** — Package renamed to `io.github.ryandxter.padpower` for the LSPosed Module Repository listing. Identical hooks; the 1.0 build used `id.rvmeur.padpower`.
+- **1.0** — First release.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).

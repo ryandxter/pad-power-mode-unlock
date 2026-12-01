@@ -1,4 +1,4 @@
-package id.rvmeur.padpower;
+package io.github.ryandxter.padpower;
 
 import android.app.Activity;
 import android.os.Bundle;

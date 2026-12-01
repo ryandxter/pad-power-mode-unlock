@@ -31,7 +31,7 @@ fi
 javac -source 17 -target 17 \
   -cp "$ANDROID_JAR:$ROOT/tools/xposed-api-82.jar" \
   -d "$OUT/classes" \
-  "$ROOT/app/src/main/java/id/rvmeur/padpower/"*.java
+  "$ROOT/app/src/main/java/io/github/ryandxter/padpower/"*.java
 
 # 3) dex
 mkdir -p "$OUT/dex"
